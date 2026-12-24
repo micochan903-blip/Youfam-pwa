@@ -1,0 +1,17 @@
+{
+  "name": "Youfam \u2014 Creator Spaces",
+  "short_name": "Youfam",
+  "description": "Find your people. Join creator-led spaces.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f5f8",
+  "theme_color": "#17131f",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
